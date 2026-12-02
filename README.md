@@ -16,10 +16,10 @@
 
 - **AI agents with manners.** Tool-calling LLM agents that ask for approval before they send or spend anything.
 - **Data plumbing.** Resumable, polite scrapers and pipelines that feed agents clean data.
-- **Business brain.** I co-founded a strategy consultancy, so I start from the problem and work back to the model.
+- **Business brain.** I work as a Business Growth Strategist at a KSA strategy consultancy, so I start from the problem and work back to the model.
 - **Teaching.** Taught Data Analysis, Data Science and AI Engineering tracks to 60+ professionals at Arabian Academy (2026).
 
-> My production agent work at a Saudi AI startup is under NDA, so what you see below is my own work.
+> My agent work at a Saudi AI startup is under NDA, so what you see below is my own work.
 
 ## Featured
 
@@ -27,6 +27,7 @@
 |---|---|---|
 | [**Argus Earth**](https://github.com/AbdelrahmanEmad253/argus-earth) | Open-source computer-vision layers (traffic, weather, search, fire, dark ships) from public cameras on a 3D globe. Built with Rowaina, in progress | `Python` `YOLO` `DuckDB` `FastAPI` |
 | [**LearNova**](https://github.com/AbdelrahmanEmad253/LearNova) | AI adaptive-learning platform. I led the team and owned the data work and docs | `Flutter` `FastAPI` `Supabase` `LLMs` |
+| **Trigeminal neuralgia research** *(in progress, repo private for now)* | With Shahd Osama: an LLM pipeline turns PubMed case reports into structured data, then classical ML predicts subtype and treatment outcome, with leakage checks | `Python` `LLM APIs` `scikit-learn` |
 | [**TechMarket_Analysis**](https://github.com/AbdelrahmanEmad253/TechMarket_Analysis) | Tech job-market study from 7 platforms: scraping, Power BI dashboards and a job recommender (built with Ali) | `Python` `Power BI` `Streamlit` |
 | [**Heart-Disease-ML-PowerBI**](https://github.com/AbdelrahmanEmad253/Heart-Disease-ML-PowerBI-Capstone) | Cardiac ML and a dashboard, with an honest write-up of how duplicate rows and leakage inflated the first scores | `scikit-learn` `Power BI` |
 | [**LEAF_DISEASE_DETECTION**](https://github.com/AbdelrahmanEmad253/LEAF_DISEASE_DETECTION) | CNN that classifies leaf images into 38 classes | `TensorFlow` `Keras` |
